@@ -76,7 +76,7 @@ public class ShapeService {
 
     private List<Shape> sortedShapes() {
         List<Shape> sorted = new ArrayList<>(shapes);
-        sorted.sort((a, b) -> Double.compare(a.area(), b.area()));
+        Collections.sort(sorted);
         return sorted;
     }
 }
